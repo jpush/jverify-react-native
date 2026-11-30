@@ -86,10 +86,10 @@ Add to Targets: 选择第一个框框
 
 ## 3. 引用
 
-参考：[App.tsx](https://github.com/jpush/jverification-react-native/blob/dev/AwesomeProject/App.tsx)
+参考：[App.tsx](https://github.com/jpush/jverify-react-native/blob/dev/AwesomeProject/App.tsx)
 
 ## 4. API
-+ API详细说明：[API详细说明.md](https://github.com/jpush/jverification-react-native/blob/dev/API.md) 
++ API详细说明：[API详细说明.md](https://github.com/jpush/jverify-react-native/blob/dev/API.md)
 
 ## 5.  其他
 
